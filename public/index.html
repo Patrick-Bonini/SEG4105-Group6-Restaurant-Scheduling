@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Restaurant shift availability</title>
+<style>
+  body { font: 1rem/1.5 system-ui, sans-serif; color: #20342c; background: #faf9f3; max-width: 46rem; margin: 4rem auto; padding: 0 1rem; }
+  form { display: grid; gap: .8rem; max-width: 24rem; }
+  label { display: grid; gap: .2rem; }
+  input, button { font: inherit; padding: .5rem; }
+  button { background: #234c39; color: white; border: 0; cursor: pointer; }
+</style>
+<main>
+  <h1>Restaurant shift availability</h1>
+  <p>Record the hours an employee can work on a given date. Entries last until you reload this page.</p>
+  <form id="availability">
+    <label>Employee name <input name="employee" required maxlength="80"></label>
+    <label>Date <input name="date" type="date" required></label>
+    <label>Available from <input name="start" type="time" required></label>
+    <label>Available until <input name="end" type="time" required></label>
+    <button>Add availability</button>
+  </form>
+  <h2>Available employees</h2>
+  <p id="empty">No availability entered yet.</p>
+  <ul id="entries" aria-live="polite"></ul>
+</main>
+<script src="availability.js"></script>
+</html>
