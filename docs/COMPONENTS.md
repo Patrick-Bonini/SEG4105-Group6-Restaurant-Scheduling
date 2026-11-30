@@ -14,6 +14,8 @@ served by Python. The weekly scheduling workflow in the README is planned work.
 | Static HTTP server | `server.py` | Serves `public/` on `0.0.0.0:8080` using a threaded request handler. | Python standard library: `functools`, `http.server`, `pathlib` |
 | Project metadata | `pyproject.toml` | Records name, version, description and minimum Python version (`>=3.9`). | Python; no third-party runtime dependencies |
 | Version-control exclusions | `.gitignore` | Excludes local environments, secrets, bytecode, build output, logs and macOS metadata. | Git |
+| Container runtime definition | `Dockerfile` | Packages the server and static page with Python 3.12, exposes port 8080 and starts the app as a non-root user. | Docker; official `python:3.12-slim` image |
+| Container build exclusions | `.dockerignore` | Excludes source-control metadata, documentation, secrets and local caches from the build context. | Docker build |
 
 ## 2. External Interfaces & APIs
 

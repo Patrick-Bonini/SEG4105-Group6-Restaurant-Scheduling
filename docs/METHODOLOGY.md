@@ -18,7 +18,7 @@ targets; it does not claim an automated test suite already exists.
 ## 2. Version Control & Branching Strategy
 
 - **Workflow:** GitHub Flow with short-lived branches from updated `main`.
-- **`main`:** Shared, runnable baseline. Validate before merging unfinished work.
+- **`main`:** Shared, runnable baseline. Merge only validated, runnable changes.
 - **Branches:** `feature/*`, `fix/*` and `docs/*` isolate functionality, fixes and
   documentation. This lab uses `feature/add-documentation` for the first README
   and `docs/architecture-and-methodology` for these specifications.
